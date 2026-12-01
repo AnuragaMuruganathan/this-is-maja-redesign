@@ -1,0 +1,7 @@
+.next/
+.vercel/
+.asset-source/
+.taste-skill/
+node_modules/
+.env*
+maja-audit.html

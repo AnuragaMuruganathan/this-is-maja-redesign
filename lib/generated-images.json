@@ -1,0 +1,112 @@
+{
+  "hero": {
+    "width": 1600,
+    "height": 951,
+    "src": "/media/hero-1600.3a858a3c84.webp",
+    "sources": [
+      {
+        "src": "/media/hero-960.850695eea6.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/hero-1600.3a858a3c84.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "hotel": {
+    "width": 1600,
+    "height": 2400,
+    "src": "/media/hotel-960.44946eca6b.webp",
+    "sources": [
+      {
+        "src": "/media/hotel-480.cb7b05a1e7.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/hotel-960.44946eca6b.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/hotel-1600.55cb64442f.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "ritual": {
+    "width": 1600,
+    "height": 2400,
+    "src": "/media/ritual-960.a15a308392.webp",
+    "sources": [
+      {
+        "src": "/media/ritual-480.2db70cc962.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/ritual-960.a15a308392.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/ritual-1600.7715fdbcf7.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "spa": {
+    "width": 1600,
+    "height": 2400,
+    "src": "/media/spa-960.e1466978b1.webp",
+    "sources": [
+      {
+        "src": "/media/spa-480.1feefff9dc.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/spa-960.e1466978b1.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/spa-1600.7f4af19843.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "studio": {
+    "width": 1600,
+    "height": 2400,
+    "src": "/media/studio-960.05278cdb95.webp",
+    "sources": [
+      {
+        "src": "/media/studio-480.d31172fcb7.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/studio-960.05278cdb95.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/studio-1600.7769dc2aa2.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "movement": {
+    "width": 1600,
+    "height": 2133,
+    "src": "/media/movement-960.ece9691359.webp",
+    "sources": [
+      {
+        "src": "/media/movement-480.ee771f5bb7.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/movement-960.ece9691359.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/movement-1600.de4c80bbfb.webp",
+        "width": 1600
+      }
+    ]
+  }
+}

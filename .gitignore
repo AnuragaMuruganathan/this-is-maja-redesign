@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.audit/
+.asset-source/
+.taste-skill/
+.vercel/
+.env*
+!.env.example
+maja-audit.html
+*.log
+.DS_Store
